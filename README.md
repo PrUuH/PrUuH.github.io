@@ -1,1 +1,17 @@
 # PrUuH.githu.io
+
+markdown
+### 📈 GitHub Activity Graph:
+![PrUuH's GitHub activity graph](https://activity-graph.herokuapp.com/graph?user
+
+markdown
+![PrUuH's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=radical)
+
+markdown
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+markdown
+### GitHub Streak Stats
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anuraghazra&theme=dark)](https://git.io/streak-stats)
+
+![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
